@@ -1,0 +1,127 @@
+/* react/src/App.css */
+
+/* Container */
+.container {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Form sections */
+.form-section {
+    margin-bottom: 30px;
+}
+
+.form-section input,
+.form-section select {
+    margin: 5px;
+    padding: 8px;
+    font-size: 14px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+    padding: 8px 15px;
+    margin: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 4px;
+    border: none;
+    background-color: #1976d2;
+    color: white;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #115293;
+}
+
+/* Report section layout */
+.report-section {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+/* Chart block */
+.chart-block {
+    width: 300px;
+}
+
+/* Table block */
+.table-block {
+    max-width: 500px;
+    overflow-x: auto;
+}
+
+/* Table styling */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 14px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #1976d2;
+    color: white;
+}
+.dialog-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.dialog-content {
+    background: white;
+    padding: 20px;
+    max-width: 95%;
+    max-height: 90%;
+    overflow-x: auto; /* allow horizontal scroll if needed */
+    overflow-y: hidden;
+    border-radius: 8px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 4px 8px;
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.report-horizontal {
+    display: flex;
+    flex-direction: row;
+    gap: 20px; /* spacing between charts and table */
+    overflow-x: auto; /* scroll if too wide */
+}
+
+.chart-block, .table-block {
+    flex: 0 0 auto; /* do not shrink */
+    min-width: 300px; /* ensure enough width */
+}
